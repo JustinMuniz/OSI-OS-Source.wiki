@@ -1,4 +1,3 @@
-# File Status Tables
 Organized by Category
 
 ## Operational
