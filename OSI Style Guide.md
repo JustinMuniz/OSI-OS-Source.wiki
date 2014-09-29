@@ -1,7 +1,6 @@
 Contributed Code Style Guide
-----------------------------
 
-Repository File Style
+## Repository File Style
 
 Subject | Rule
 ------- | ----
@@ -10,7 +9,7 @@ Files per program | Only when required by external software
 File names | 
 Directory hierarchy | 
 
-General Code Style Rules
+## General Code Style Rules
 
 Subject | Rule
 ------- | ----
@@ -23,7 +22,7 @@ Version and license information | Only out-of-band in central external file
 Function prototypes | As few as necessary
 Tab length | 
 
-Specific Code Style Rules
+## Specific Code Style Rules
 
 Subject | Rule
 ------- | ----
