@@ -6,10 +6,8 @@ _i.e. the file is in working order_
 
 ## Style
 
-_i.e. varible, constant, and function name changes, style guide metrics, vertical spacing, comment removal, lint removal_
-
-**Directory** | **File Name** | **Comments Removed** | **Vertical Space Removed**
-------------- | ------------- | -------------------- | --------------------------
+**Directory** | **File Name** | **Comments Removed** | **Vertical Space Removed** | **Lint Use Discontinued** | **Style Guide Compliant** | **Entities Logically Named** | 
+------------- | ------------- | ---------- | ---------- | ----------| ---------- | ------ | ---- | 
 /bin/ | cat.c | yes | yes
 /bin/ | chflags.c | yes | yes
 /bin/ | chio.c | yes | yes
