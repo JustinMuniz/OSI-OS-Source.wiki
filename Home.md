@@ -1,7 +1,5 @@
 **Welcome to the OSI-OS-Source wiki!**
 
-_Breif description of project_
-
 [Project Goals](Goals)
 
 [Communication Methods](Communication)
