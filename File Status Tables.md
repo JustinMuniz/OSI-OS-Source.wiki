@@ -6,7 +6,11 @@ _i.e. the file is in working order_
 
 ## Style
 
-_i.e. varible, constant, and function name changes, style guide metrics, vertical spacing, comment removal_
+_i.e. varible, constant, and function name changes, style guide metrics, vertical spacing, comment removal, lint removal_
+
+**Directory** | **File Name** | **Comments Removed** | **Vertical Space Removed**
+------------- | ------------- | -------------------- | --------------------------
+/bin/ | cat.c | yes | yes
 
 ## Structure
 
