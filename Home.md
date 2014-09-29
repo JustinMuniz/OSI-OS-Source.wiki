@@ -8,14 +8,14 @@
 
 [Changes](Changes)
 
-[Sub Projects](Projects)
+[Sub Projects](Sub-Projects)
 
-[Repository Operational Task List](TaskList)
+[Repository Operational Task List](Repository-Operational-Task-List)
 
-[File Status Tables](FileStatus)
+[File Status Tables](File-Status-Tables)
 
 ***
 
-[OSI Style Guide](OSIStyleGuide)
+[OSI Style Guide](OSI-Style-Guide)
 
 [OSI Source Code Markup Language](OSISCML)
