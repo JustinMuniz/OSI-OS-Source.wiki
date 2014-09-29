@@ -1,6 +1,3 @@
-Tasks
------
-
 - [ ] Create a document with each of the licenses covering this repository
 - [ ] Change variable names and other "labels" to be more useful
 - [ ] Try to improve existing software approaches
