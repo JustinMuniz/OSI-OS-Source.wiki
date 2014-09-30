@@ -45,6 +45,85 @@ _FBSDID_
 /games/ | ppt.c | yes | yes | no | yes | no |
 /games/ | primes.c |  |  |  |  |  |
 /games/ | random.c |  |  |  |  |  |
-/sbin/ |  |  |  |  |  |  |
+/sbin/ | adjkerntz.c |
+/sbin/ | atmconfig.c |
+/sbin/ | badsect.c |
+/sbin/ | bsdlabel.c |
+/sbin/ | ccdconfig.c |
+/sbin/ | clri.c |
+/sbin/ | comcontrol.c |
+/sbin/ | conscontrol.c |
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
+/sbin/ | 
 /usr.bin/ |  |  |  |  |  |  |
 /usr.sbin/ |  |  |  |  |  |  |
