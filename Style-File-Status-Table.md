@@ -2,7 +2,7 @@
 
 _FBSDID_
 
-**Directory** | **File Name** | **Comments Removed** | **Vertical Space Removed** | **Lint Use Discontinued** | **Style Guide Compliant** | **Entities Logically Named** | 
+**Directory** | **File Name** | **Comments Removed** | **Vertical Space Removed** | **Lint Use Discontinued** | **Compliant Format** | **Entities Logically Named** | 
 ------------- | ------------- | ---------- | ---------- | ----------| ---------- | ------ | ---- | 
 /bin/ | cat.c | yes | yes | yes | yes | no |
 /bin/ | chflags.c | yes | yes | yes  | yes | no |
