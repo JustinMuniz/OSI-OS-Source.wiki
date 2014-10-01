@@ -10,7 +10,7 @@ _i.e. the file is in working order_
 
 ## Structure
 
-_i.e. directory changes, file name changes, file convergence, documentation markup, compiling markup, licensing markup, usage statement removal, makefile moved, documentation files moved, man files moved, _
+_i.e. directory changes, file name changes, file convergence, documentation markup, compiling markup, licensing markup, usage statement removal, makefile moved, documentation files moved, man files moved, old test files moved, new test files created_
 
 ## Efficiency
 
