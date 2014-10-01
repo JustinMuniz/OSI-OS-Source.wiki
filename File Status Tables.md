@@ -4,7 +4,9 @@ Organized by Category
 
 _i.e. the file is in working order_
 
-[Style File Status Table](Style-File-Status-Table)
+## Style
+
+[View Style File Status Table](Style-File-Status-Table)
 
 ## Structure
 
