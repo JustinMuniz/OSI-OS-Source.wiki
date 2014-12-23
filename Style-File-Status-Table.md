@@ -14,7 +14,7 @@ Please choose a root subdirectory to filter the status output.
 * [lib](Style-File-Status-Table-lib)
 * [libexec](Style-File-Status-Table-libexec)
 * [release](Style-File-Status-Table-release)
-* [sbin](Style-File-Status-Table-sbin)
+* [sbin](Style-File-Status-Table-for-sbin-Directory)
 * [share](Style-File-Status-Table-share)
 * [sys](Style-File-Status-Table-sys)
 * [usr.bin](Style-File-Status-Table-usr-bin)
@@ -33,85 +33,5 @@ Please choose a root subdirectory to filter the status output.
 /games/ | ppt.c | yes | yes | no | yes | no |
 /games/ | primes.c |  |  |  |  |  |
 /games/ | random.c |  |  |  |  |  |
-/sbin/ | adjkerntz.c |
-/sbin/ | atmconfig.c |
-/sbin/ | badsect.c |
-/sbin/ | bsdlabel.c |
-/sbin/ | ccdconfig.c |
-/sbin/ | clri.c |
-/sbin/ | comcontrol.c |
-/sbin/ | conscontrol.c |
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
-/sbin/ | 
 /usr.bin/ |  |  |  |  |  |  |
 /usr.sbin/ |  |  |  |  |  |  |
