@@ -2,6 +2,26 @@
 
 _FBSDID_
 
+**Project Root Directory**
+
+[bin](Style-File-Status-Table-bin)
+[cddl](Style-File-Status-Table-cddl)
+[contrib](Style-File-Status-Table-contrib)
+[crypto](Style-File-Status-Table-crypto)
+[etc](Style-File-Status-Table-etc)
+[games](Style-File-Status-Table-games)
+[gnu](Style-File-Status-Table-gnu)
+[include](Style-File-Status-Table-include)
+[kerberos5](Style-File-Status-Table-kerberos5)
+[lib](Style-File-Status-Table-lib)
+[libexec](Style-File-Status-Table-libexec)
+[release](Style-File-Status-Table-release)
+[sbin](Style-File-Status-Table-sbin)
+[share](Style-File-Status-Table-share)
+[sys](Style-File-Status-Table-sys)
+[usr.bin](Style-File-Status-Table-usr-bin)
+[usr.sbin](Style-File-Status-Table-usr-sbin)
+
 **Directory** | **File Name** | **Comments Removed** | **Vertical Space Removed** | **Lint Use Discontinued** | **Compliant Format** | **Entities Logically Named** | 
 ------------- | ------------- | ---------- | ---------- | ----------| ---------- | ------ | ---- | 
 /bin/ | cat.c | yes | yes | yes | yes | no |
