@@ -1,5 +1,5 @@
 - [ ] Create a document with each of the licenses covering this repository
-- [ ] Change variable names and other "labels" to be more useful
+- [ ] Add product description to README.md
 - [ ] Try to improve existing software approaches
 - [ ] Finish the style standards table
 - [ ] Create mechanism for translating file names from FreeBSD to OSI-OS locations
