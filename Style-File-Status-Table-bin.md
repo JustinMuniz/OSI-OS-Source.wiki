@@ -1,6 +1,6 @@
 ## Style File Status Table
 
-**Filtered to Just /bin Directory**
+**Filtered to display /bin Directory**
 
 **Directory** | **File Name** | **Comments Removed** | **Vertical Space Removed** | **Lint Use Discontinued** | **Compliant Format** | **Entities Logically Named** | 
 ------------- | ------------- | ---------- | ---------- | ----------| ---------- | ------ | ---- | 
