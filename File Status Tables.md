@@ -2,7 +2,7 @@ Organized by Category
 
 ## Operational
 
-_i.e. the file is in working order_
+_i.e. the file is in working order: it compiles, executes, and passes tests correctly and with stability_
 
 ## Style
 
