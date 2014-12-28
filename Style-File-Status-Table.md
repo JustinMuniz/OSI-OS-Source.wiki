@@ -15,7 +15,7 @@ Please choose a root subdirectory to filter the status output.
 * ~~[contrib](Style-File-Status-Table-contrib)~~
 * ~~[crypto](Style-File-Status-Table-crypto)~~
 * ~~[etc](Style-File-Status-Table-etc)~~
-* :triangular_flag_on_post:[games](Style-File-Status-Table-games)
+* [games](Style-File-Status-Table-games)
 * ~~[gnu](Style-File-Status-Table-gnu)~~
 * ~~[include](Style-File-Status-Table-include)~~
 * ~~[kerberos5](Style-File-Status-Table-kerberos5)~~
