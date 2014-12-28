@@ -1,3 +1,9 @@
+***
+
+_note: files with a red flag have either an incomplete or unknown status_
+
+***
+
 **Filtered to display /bin Directory**
 
 **Directory** | **File Name** | **Comments Removed** | **Vertical Space Removed** | **Lint Use Discontinued** | **Compliant Format** | **Entities Logically Named** | 
