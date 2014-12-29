@@ -5,3 +5,4 @@
 - [ ] Create mechanism for translating file names from FreeBSD to OSI-OS locations
 - [ ] Copy code specific style set to [OSI Style Guide](OSI-Style-Guide)
 - [ ] Add FBSDID column to style file status table
+- [ ] Replace Gnu utilities
