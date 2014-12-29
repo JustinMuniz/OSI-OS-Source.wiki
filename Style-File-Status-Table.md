@@ -16,13 +16,12 @@ Please choose a root subdirectory to filter the status output.
 * ~~[crypto](Style-File-Status-Table-crypto)~~
 * ~~[etc](Style-File-Status-Table-etc)~~
 * [games](Style-File-Status-Table-games)
-* ~~[gnu](Style-File-Status-Table-gnu)~~
 * ~~[include](Style-File-Status-Table-include)~~
 * ~~[kerberos5](Style-File-Status-Table-kerberos5)~~
 * ~~[lib](Style-File-Status-Table-lib)~~
 * ~~[libexec](Style-File-Status-Table-libexec)~~
 * ~~[release](Style-File-Status-Table-release)~~
-* :triangular_flag_on_post:[sbin](Style-File-Status-Table-for-sbin-Directory)
+* [sbin](Style-File-Status-Table-for-sbin-Directory)
 * ~~[share](Style-File-Status-Table-share)~~
 * ~~[sys](Style-File-Status-Table-sys)~~
 * ~~[usr.bin](Style-File-Status-Table-usr-bin)~~
