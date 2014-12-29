@@ -15,7 +15,7 @@ Please choose a root subdirectory to filter the status output.
 * ~~[contrib](Style-File-Status-Table-contrib)~~
 * ~~[crypto](Style-File-Status-Table-crypto)~~
 * ~~[etc](Style-File-Status-Table-etc)~~
-* [games](Style-File-Status-Table-games)
+* [games](Style-File-Status-Table-for-games-Directory)
 * ~~[include](Style-File-Status-Table-include)~~
 * ~~[kerberos5](Style-File-Status-Table-kerberos5)~~
 * ~~[lib](Style-File-Status-Table-lib)~~
