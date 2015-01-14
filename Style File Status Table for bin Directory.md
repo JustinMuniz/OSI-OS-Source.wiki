@@ -10,9 +10,9 @@ _note: files with a red flag have either an incomplete or unknown status_
 ------------- | ------------- | ---------- | ---------- | ----------| ---------- | ------ | ---- | 
 /bin/ | **cat.c** | yes | yes | yes | yes | :triangular_flag_on_post: | :triangular_flag_on_post: |
 /bin/ | **chflags.c** | yes | yes | yes  | yes | :triangular_flag_on_post: | :triangular_flag_on_post: |
-/bin/ | **chio.c** | yes | yes | :triangular_flag_on_post:no | yes | :triangular_flag_on_post: | yes |
+/bin/ | **chio.c** | yes | yes | yes | yes | :triangular_flag_on_post: | yes |
 /bin/ | **chmod.c** | yes | yes | yes | yes | :triangular_flag_on_post: | :triangular_flag_on_post: |
-/bin/ | **cp.c** | yes | yes | :triangular_flag_on_post:no | yes | :triangular_flag_on_post: | yes |
+/bin/ | **cp.c** | yes | yes | yes | yes | :triangular_flag_on_post: | yes |
 /bin/ | **dd.c** | :triangular_flag_on_post: | :triangular_flag_on_post: | :triangular_flag_on_post: | :triangular_flag_on_post: | :triangular_flag_on_post: | :triangular_flag_on_post: |
 /bin/ | **df.c** | yes | yes | yes | yes | :triangular_flag_on_post: | :triangular_flag_on_post: |
 /bin/ | **domainname.c** | yes | yes |  yes | yes | :triangular_flag_on_post: | :triangular_flag_on_post: |
@@ -32,7 +32,7 @@ _note: files with a red flag have either an incomplete or unknown status_
 /bin/ | **pwd.c** | yes | yes | yes | yes | :triangular_flag_on_post: | :triangular_flag_on_post: |
 /bin/ | **realpath.c** | yes | yes | yes | yes | :triangular_flag_on_post: | :triangular_flag_on_post: |
 /bin/ | **rm.c** | yes | yes | yes | yes | :triangular_flag_on_post: | :triangular_flag_on_post: |
-/bin/ | **rmdir.c** | yes | yes | yes | yes | :triangular_flag_on_post:no | :triangular_flag_on_post: |
+/bin/ | **rmdir.c** | yes | yes | yes | yes | :triangular_flag_on_post: | :triangular_flag_on_post: |
 /bin/ | **sh.c** | :triangular_flag_on_post: | :triangular_flag_on_post: | :triangular_flag_on_post: | :triangular_flag_on_post: | :triangular_flag_on_post: | :triangular_flag_on_post: |
 /bin/ | **sleep.c** | yes | yes | yes | yes | :triangular_flag_on_post: | :triangular_flag_on_post: |
 /bin/ | **sync.c** | yes | yes | yes | yes | :triangular_flag_on_post: | :triangular_flag_on_post: |
