@@ -1,8 +1,8 @@
 ***
 
-_note: struck-through links are to unwritten pages_
+_:bell: Struck-through links are to unwritten pages_
 
-_note: red flags mark tables under construction_
+_:bell: Red flags mark tables under construction_
 
 ***
 
