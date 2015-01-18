@@ -7,3 +7,4 @@
 - [ ] Add FBSDID column to style file status table
 - [ ] Replace Gnu utilities
 - [ ] Move /games to developer tools repository
+- [ ] Move /sys to developer tools repository
