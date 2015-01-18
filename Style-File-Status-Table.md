@@ -22,5 +22,5 @@ Please choose a root subdirectory to filter the status output.
 * ~~[libexec](Style-File-Status-Table-libexec)~~
 * [sbin](Style-File-Status-Table-for-sbin-Directory)
 * ~~[share](Style-File-Status-Table-share)~~
-* ~~[usr.bin](Style-File-Status-Table-usr-bin)~~
+* [usr.bin](Style-File-Status-Table-for-usr-bin-Directory) :triangular_flag_on_post:
 * ~~[usr.sbin](Style-File-Status-Table-usr-sbin)~~
