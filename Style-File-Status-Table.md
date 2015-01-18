@@ -23,6 +23,5 @@ Please choose a root subdirectory to filter the status output.
 * ~~[release](Style-File-Status-Table-release)~~
 * [sbin](Style-File-Status-Table-for-sbin-Directory)
 * ~~[share](Style-File-Status-Table-share)~~
-* ~~[sys](Style-File-Status-Table-sys)~~
 * ~~[usr.bin](Style-File-Status-Table-usr-bin)~~
 * ~~[usr.sbin](Style-File-Status-Table-usr-sbin)~~
