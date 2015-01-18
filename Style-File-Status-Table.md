@@ -20,7 +20,6 @@ Please choose a root subdirectory to filter the status output.
 * ~~[kerberos5](Style-File-Status-Table-kerberos5)~~
 * ~~[lib](Style-File-Status-Table-lib)~~
 * ~~[libexec](Style-File-Status-Table-libexec)~~
-* ~~[release](Style-File-Status-Table-release)~~
 * [sbin](Style-File-Status-Table-for-sbin-Directory)
 * ~~[share](Style-File-Status-Table-share)~~
 * ~~[usr.bin](Style-File-Status-Table-usr-bin)~~
