@@ -6,5 +6,4 @@
 - [ ] Copy code specific style set to [OSI Style Guide](OSI-Style-Guide)
 - [ ] Add FBSDID column to style file status table
 - [ ] Replace Gnu utilities
-- [ ] Move /games to developer tools repository
-- [ ] Move /sys to developer tools repository
+- [ ] Move /games style status table to developer tools repository wiki
