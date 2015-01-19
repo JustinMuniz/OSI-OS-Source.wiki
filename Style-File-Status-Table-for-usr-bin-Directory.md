@@ -1,6 +1,6 @@
 ***
 
-_:bell: files with a red flag have either an incomplete or unknown status_
+_:bell: Files with a red flag have either an incomplete or unknown status_
 
 ***
 
