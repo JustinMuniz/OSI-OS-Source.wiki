@@ -6,7 +6,7 @@
 
 ***
 
-[Changes](Changes)
+[Road Map](Road-Map)
 
 [Sub Projects](Sub-Projects)
 
@@ -19,3 +19,5 @@
 [OSI Style Guide](OSI-Style-Guide)
 
 [OSI Source Code Markup Language](OSISCML)
+
+[Software Licensing](Software-Licensing)
