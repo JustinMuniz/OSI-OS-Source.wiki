@@ -1,8 +1,8 @@
 **Welcome to the OSI-OS-Source wiki!**
 
-[Project Goals](Goals)
+[Project Summary](Project-Summary)
 
-[Communication Methods](Communication)
+[Communication Methods](Communication-Methods)
 
 ***
 
