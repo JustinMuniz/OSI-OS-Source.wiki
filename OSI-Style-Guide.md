@@ -5,7 +5,7 @@ Contributed Code Style Guide
 Subject | Rule
 ------- | ----
 Build method | External libraries and custom configuration programs
-Files per program | Only when required by external software
+Multiple source files per program | Only when required by external software
 File names | 
 Directory hierarchy | 
 
