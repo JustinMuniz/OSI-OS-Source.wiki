@@ -1,9 +1,9 @@
-- [ ] Create a document with each of the licenses covering this repository
 - [ ] Add project description to README.md
-- [ ] Try to improve existing software approaches
 - [ ] Finish the style standards table
-- [ ] Create mechanism for translating file names from FreeBSD to OSI-OS locations
-- [ ] Copy code specific style set to [OSI Style Guide](OSI-Style-Guide)
-- [ ] Add FBSDID column to style file status table
-- [ ] Replace Gnu utilities
 - [ ] Move /games style status table to developer tools repository wiki
+
+***
+
+- [ ] Create mechanism for translating file names from FreeBSD to OSI-OS locations
+- [ ] Replace Gnu utilities
+- [ ] Try to improve existing software approaches
