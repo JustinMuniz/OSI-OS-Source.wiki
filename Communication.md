@@ -1,0 +1,1 @@
+For the time being, Justin Muniz is the sole contributor to this project. You can contact him via his email address: Justin.Muniz@Maine.edu. Please be sure to refer to this project in the subject for all correspondence!
