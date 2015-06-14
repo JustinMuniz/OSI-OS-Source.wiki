@@ -18,6 +18,6 @@
 
 [OSI Style Guide](OSI-Style-Guide)
 
-[OSI Source Code Markup Language](OSISCML)
+[OSI Source Code Markup Language](OSI-Source-Code-Markup-Language)
 
 [Software Licensing](Software-Licensing)
